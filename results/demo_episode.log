@@ -1,0 +1,14 @@
+[collect_data] Checkpoint: checkpoints/rl_expert.pt | format: npz | seed: 21 | device: cpu
+[collect_data] Episode 1/1 saved | attempts: 1 | SR: 100.0% | avg_len: 231
+[collect_data] Done. Saved 1 episodes (npz) to dataset/demo_seed21/ за 35s
+obs      shape=(231, 84, 84, 3) dtype=uint8
+actions  shape=(231, 8) dtype=float32
+dones    shape=(231,) dtype=float32
+success  shape=() dtype=int64
+Эпизод успешный
+t=0: -1.000 -1.000 -1.000 -1.000 -0.171 +0.008 -1.000 +1.000
+t=57: -0.509 -0.170 -0.086 -0.984 -0.691 +0.992 -0.886 +1.000
+t=115: -0.027 -0.018 -0.000 -0.990 +0.044 +0.998 +0.013 +1.000
+t=172: +0.013 -0.612 +0.108 -1.000 +0.114 +0.993 -0.107 +1.000
+t=230: +0.079 -0.002 +0.023 +0.979 -0.228 -0.733 +0.052 -1.000
+Картинка: results_seed43/episode_frames.png
